@@ -1,4 +1,4 @@
-package cl.servlets;
+package cl.hola.web.servlets;
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
