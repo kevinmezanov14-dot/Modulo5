@@ -1,0 +1,24 @@
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# Servidores locales
+Servers/
+
+# Logs
+*.log
+
+# Librerías manuales (NO subir drivers)
+WEB-INF/lib/
+
+# Maven/Gradle target
+target/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+# Librerías manuales
+src/main/webapp/WEB-INF/lib/
